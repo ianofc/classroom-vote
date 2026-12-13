@@ -1,113 +1,187 @@
-# Welcome to your Lovable project
+# vite_react_shadcn_ts
 
-## Project info
+> *Integrante do ecossistema **MultiVerso IO · IO Santos Group** — documentação técnica mantida pelo **Agente CLIO** (`Pantheon IO · penta-spec-cli`).*
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+<div align="center">
 
-## How can I edit this code?
+**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID**
 
-There are several ways of editing your application.
+![Version](https://img.shields.io/badge/version-1.0.0-4f46e5)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES2023-F7DF1E?logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-20+-339933?logo=node.js&logoColor=white)
+![React](https://img.shields.io/badge/React-18+-61DAFB?logo=react&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5+-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![CLIO](https://img.shields.io/badge/CLIO_Docs-Pantheon_IO-059669)
 
-**Use Lovable**
+</div>
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+---
 
-Changes made via Lovable will be committed automatically to this repo.
+## 📖 Sumário
 
-**Use your preferred IDE**
+- [Visão Geral](#-visão-geral)
+- [Arquitetura & Fluxo](#-arquitetura--fluxo)
+- [Stack & Tecnologias Reais](#-stack--tecnologias-reais)
+- [Estrutura de Pastas](#-estrutura-de-pastas)
+- [Comandos CLI & Scripts](#-comandos-cli--scripts)
+- [Variáveis de Ambiente](#-variáveis-de-ambiente)
+- [Documentação Completa (`docs/`)](#-documentação-completa-docs)
+- [Como Executar Localmente](#-como-executar-localmente)
+- [Testes & Qualidade](#-testes--qualidade)
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+---
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## 🌟 Visão Geral
 
-Follow these steps:
+URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+| Dimensão | Estado Mapeado no Repositório |
+| :--- | :--- |
+| **Stack Principal** | `Node.js (TypeScript)` |
+| **Versão** | `1.0.0` |
+| **Base de Código** | `87` arquivo(s)-fonte · `1` arquivo(s) de teste |
+| **Containerização** | Execução local nativa |
+| **Endpoints / Scripts** | `0` rota(s) HTTP · `7` script(s) · `0` comando(s) CLI |
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+---
 
-# Step 3: Install the necessary dependencies.
-npm i
+## 🏗️ Arquitetura & Fluxo
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```mermaid
+flowchart TB
+    USER["Usuário / Cliente / API"]
+    subgraph CORE["vite_react_shadcn_ts (Node.js (TypeScript))"]
+        public["public (1 arq.)"]
+        src["src (82 arq.)"]
+    end
+    USER --> public
+    public --> src
+```
+
+---
+
+## 🛠️ Stack & Tecnologias Reais
+
+| Categoria / Tecnologia | Status no Repositório |
+| :--- | :--- |
+| **CSS3** | Detectado nos manifestos e código-fonte real |
+| **HTML5** | Detectado nos manifestos e código-fonte real |
+| **JavaScript** | Detectado nos manifestos e código-fonte real |
+| **Node.js** | Detectado nos manifestos e código-fonte real |
+| **React** | Detectado nos manifestos e código-fonte real |
+| **Supabase** | Detectado nos manifestos e código-fonte real |
+| **Tailwind CSS** | Detectado nos manifestos e código-fonte real |
+| **TypeScript** | Detectado nos manifestos e código-fonte real |
+| **Vite** | Detectado nos manifestos e código-fonte real |
+
+---
+
+## 📁 Estrutura de Pastas
+
+| Módulo | Caminho | Arquivos | Docker | Papel Identificado |
+| :--- | :--- | :---: | :---: | :--- |
+| **public** | `public/` | 1 | Não | Módulo `public` |
+| **src** | `src/` | 82 | Não | Módulo `src` |
+
+```text
+classroom-vote/
+├── public/
+│   ├── _redirects
+│   ├── favicon.ico
+│   ├── manifest.json
+│   ├── placeholder.svg
+│   └── robots.txt
+├── src/
+│   ├── components/
+│   ├── data/
+│   ├── hooks/
+│   ├── lib/
+│   ├── pages/
+│   ├── test/
+│   ├── App.css
+│   ├── App.tsx
+│   ├── index.css
+│   ├── main.tsx
+│   ├── pdf-generator.tsx
+│   └── vite-env.d.ts
+├── .env.example
+├── .gitignore
+├── bun.lockb
+├── components.json
+├── eslint.config.js
+├── index.html
+├── package-lock.json
+├── package.json
+├── postcss.config.js
+├── README.md
+├── tailwind.config.ts
+├── tsconfig.app.json
+├── tsconfig.json
+├── tsconfig.node.json
+├── vite.config.ts
+└── vitest.config.ts
+```
+
+---
+
+## ⚡ Comandos CLI & Scripts
+
+- `npm run dev` → `vite`
+- `npm run build` → `vite build`
+- `npm run build:dev` → `vite build --mode development`
+- `npm run lint` → `eslint .`
+- `npm run preview` → `vite preview`
+- `npm run test` → `vitest run`
+- `npm run test:watch` → `vitest`
+
+---
+
+## 🔐 Variáveis de Ambiente
+
+Configure estas variáveis em um arquivo `.env` local (nunca versione segredos no Git):
+
+```env
+VITE_SUPABASE_ANON_KEY=
+VITE_SUPABASE_DB_PASSWORD=
+VITE_SUPABASE_URL=
+```
+
+---
+
+## 📚 Documentação Completa (`docs/`)
+
+| Guia | Descrição |
+| :--- | :--- |
+| [**docs/ARCHITECTURE.md**](docs/ARCHITECTURE.md) | Topologia do sistema, diagrama Mermaid, responsabilidades dos módulos e superfícies de integração. |
+| [**docs/CONTRIBUTING.md**](docs/CONTRIBUTING.md) | Fluxo de contribuição, padrões de commit e checklist de validação Zero-Trust. |
+
+---
+
+## 💻 Como Executar Localmente
+
+### Node.js / Frontend
+
+```bash
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## ✅ Testes & Qualidade
 
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
-
-## Persistência real com Supabase (CRUD + relatórios)
-
-Para elevar a segurança e garantir dados reais de votação, o projeto agora suporta persistência no Supabase.
-
-### 1) Variáveis de ambiente
-
-Copie `.env.example` para `.env` e preencha a chave anon:
-
-```sh
-cp .env.example .env
+```bash
+npm test
+penta-spec doctor -p .
 ```
 
-### 2) Estrutura mínima no banco
+---
 
-Execute no SQL Editor do Supabase:
-
-```sql
-create table if not exists vote_sessions (
-  id uuid primary key default gen_random_uuid(),
-  turma_id text not null,
-  turma_name text not null,
-  total_voters integer not null,
-  created_at timestamptz not null default now()
-);
-
-create table if not exists votes (
-  id uuid primary key default gen_random_uuid(),
-  session_id uuid not null references vote_sessions(id) on delete cascade,
-  turma_id text not null,
-  candidate_number integer,
-  vote_type text not null check (vote_type in ('candidate', 'branco', 'nulo')),
-  voter_index integer not null,
-  created_at timestamptz not null default now()
-);
-```
-
-### 3) Segurança
-
-Ative RLS nas tabelas e crie policies de acordo com o fluxo da escola (acesso autenticado para gestão).
+<div align="center">
+Desenvolvido por <b>IO Santos Group / MultiVerso IO</b> · Documentado pelo <b>Agente CLIO (Pantheon IO)</b> em 2026-12-13 23:18 UTC
+</div>
